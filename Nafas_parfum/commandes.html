@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAFAS | Commandes en Ligne</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Montserrat:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="accueil.html" class="logo-link">
+                <span class="logo-nafas">NAFAS</span>
+                <span class="slogan-nafas">eau du parfume</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="accueil.html">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="avis.html">Avis</a></li>
+                <li><a href="about.html">Équipe</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="commandes.html" class="btn-commande active">Commander Maintenant</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="commandes" class="order-section">
+            <h2>Votre Panier & Commande en Ligne</h2>
+            <div class="cart-summary">
+                <h3>Résumé du Panier 🛒</h3>
+                <ul id="cart-list">
+                    <li>Panier vide. Ajoutez des produits via la page <a href="produits.html">Produits</a>.</li>
+                </ul>
+                <p>Sous-Total: <span id="sub-total">0</span> DT</p>
+                <p class="promo-applied">Réduction Offre 2+1: - <span id="discount">0</span> DT</p>
+                <h3 class="total-line">Total Final à Payer: <span id="final-total">0</span> DT</h3>
+            </div>
+
+            <form id="order-form">
+                <h3>Informations de Livraison</h3>
+                <input type="text" id="nom" placeholder="Nom & Prénom" required>
+                <input type="tel" id="telephone" placeholder="Téléphone (requis)" required>
+                <input type="text" id="adresse"
+                    placeholder="Adresse Complète (Localisation: Mahdia, Charben, Awled Ahmed...)" required>
+
+                <div class="payment-option">
+                    <input type="radio" id="paiement-livraison" name="paiement" value="cash" checked>
+                    <label for="paiement-livraison">Paiement à la Livraison 💰 (Uniquement disponible sur nos zones :
+                        Mahdia, Charben, Awled Ahmed)</label>
+                </div>
+
+                <button type="submit" class="btn-submit-order">Confirmer la Commande</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Nafas Eau du Parfum | Parfums Locaux Tunisiens | Mahdia</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

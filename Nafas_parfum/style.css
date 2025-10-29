@@ -1,0 +1,1085 @@
+/* Variables et Reset */
+:root {
+    --color-primary: #000000;
+    /* Noir */
+    --color-secondary: #CDB474;
+    /* Couleur Or/Accent */
+    --color-bg-light: #f8f8f8;
+    /* Arrière-plan très clair */
+    --font-elegant: 'Cormorant Garamond', serif;
+    --font-body: 'Montserrat', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-primary);
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-elegant);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2.5em;
+    padding-top: 30px;
+}
+
+section {
+    padding: 80px 5%;
+    min-height: 100vh;
+}
+
+/* --- Navigation & Header --- */
+header {
+    background-color: #fff;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.08);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+.logo-nafas {
+    font-family: var(--font-elegant);
+    font-size: 1.8em;
+    font-weight: 700;
+    display: block;
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: 3px;
+    letter-spacing: 2px;
+}
+
+.slogan-nafas {
+    font-size: 0.8em;
+    font-family: var(--font-body);
+    display: block;
+    text-transform: lowercase;
+    margin-top: 2px;
+}
+
+.logo-link {
+    text-decoration: none;
+    color: var(--color-primary);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-primary);
+    margin: 0 15px;
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--color-secondary);
+    border-bottom: 2px solid var(--color-secondary);
+}
+
+.btn-commande {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 10px 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    border: 1px solid var(--color-secondary);
+    transition: all 0.3s ease;
+}
+
+.btn-commande:hover {
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+/* --- Boutons Sociaux dans le Header --- */
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    font-size: 1.2em;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    text-align: center;
+    border-radius: 50%;
+    color: var(--color-primary);
+    background-color: #f0f0f0;
+    transition: all 0.3s ease;
+    border: 1px solid #ddd;
+}
+
+.social-icon:hover {
+    color: var(--color-primary);
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    box-shadow: 0 4px 8px rgba(205, 180, 116, 0.4);
+    transform: scale(1.1);
+}
+
+/* --- ACCUEIL (Style Héro - Fond Noir Uni) --- */
+
+.hero-section {
+    /* Fond Noir Uni */
+    background-color: var(--color-primary);
+
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding-top: 80px;
+    position: relative;
+}
+
+.hero-content {
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 200px;
+}
+
+/* Texte "Découvrez la Collection" (Paragraphe) */
+.hero-section .hero-content p {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    /* Réduit l'espace car le h3 est juste après */
+    font-weight: 400;
+    color: #fff;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+    font-family: var(--font-elegant);
+    letter-spacing: 1.5px;
+}
+
+/* NOUVEL STYLE : H3 Accroche (L'essence de la Tunisie) */
+.hero-section .hero-content h3 {
+    font-size: 1.5em;
+    font-family: var(--font-body);
+    font-weight: 300;
+    color: var(--color-secondary);
+    /* Couleur Or */
+    margin-bottom: 50px;
+    /* Espace avant le bouton */
+    text-shadow: 0 0 5px rgba(205, 180, 116, 0.5);
+    /* Petit effet lumineux */
+    letter-spacing: 1px;
+}
+
+
+.btn-discover-black {
+    padding: 18px 40px;
+    background-color: var(--color-secondary);
+    border: 1px solid var(--color-secondary);
+    color: var(--color-primary);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: all 0.4s ease;
+    display: inline-block;
+    font-size: 1.1em;
+}
+
+.btn-discover-black:hover {
+    background-color: #fff;
+    border-color: var(--color-secondary);
+    color: var(--color-primary);
+    box-shadow: 0 5px 20px rgba(205, 180, 116, 0.6);
+    transform: translateY(-3px);
+}
+
+/* --- GALERIE DE PRODUITS PHARES (Accueil) --- */
+
+.featured-products-gallery {
+    padding: 80px 5%;
+    background-color: #fcfcfc;
+    text-align: center;
+    min-height: auto;
+}
+
+.featured-products-gallery h2 {
+    color: var(--color-primary);
+    font-size: 3em;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--color-secondary);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.gallery-intro {
+    font-size: 1.2em;
+    color: #555;
+    margin-bottom: 50px;
+    font-weight: 300;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-item .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: #fff;
+    padding: 15px;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    text-align: left;
+}
+
+.gallery-item:hover .overlay {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery-item .overlay p {
+    margin: 0;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--color-secondary);
+}
+
+.featured-products-gallery .btn-discover-black {
+    margin-top: 60px;
+}
+
+
+/* --- PRODUITS (Design Tendance/Flottant) --- */
+.products-section {
+    padding-top: 100px;
+    background-color: #fcfcfc;
+}
+
+.products-section h2 {
+    color: var(--color-primary);
+    font-size: 3em;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+.product-filters {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.filter-btn {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 8px 18px;
+    margin: 5px 8px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 0.9em;
+    font-weight: 600;
+    transition: all 0.3s;
+    color: #555;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: var(--color-primary);
+    box-shadow: 0 4px 8px rgba(205, 180, 116, 0.3);
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    justify-content: center;
+}
+
+.product-card {
+    background-color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+.product-card h3 {
+    font-size: 1.8em;
+    color: var(--color-primary);
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.product-card .prices {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    color: #555;
+}
+
+.product-card .prices span {
+    font-weight: 700;
+    color: var(--color-secondary);
+    font-size: 1.3em;
+    margin-left: 5px;
+}
+
+.add-to-cart {
+    background-color: var(--color-primary);
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    margin-top: 10px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: background-color 0.3s, color 0.3s;
+    border-radius: 3px;
+    width: 100%;
+}
+
+.add-to-cart:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.special-offer {
+    background-color: var(--color-primary);
+    color: #fff;
+    padding: 40px;
+    text-align: center;
+    margin-top: 80px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.title-offer {
+    font-family: var(--font-elegant);
+    font-size: 2.5em;
+    color: var(--color-secondary);
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+}
+
+.promo-text {
+    font-size: 1.4em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.btn-commande-offre {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    padding: 15px 40px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.btn-commande-offre:hover {
+    background-color: #fff;
+    color: var(--color-primary);
+}
+
+
+/* --- AVIS CLIENTS (Testimonials - Design Noir) --- */
+
+.testimonials-section {
+    padding: 80px 5%;
+    background-color: var(--color-primary);
+    color: #fff;
+    min-height: 100vh;
+}
+
+.testimonials-section h2 {
+    color: var(--color-secondary);
+    font-size: 3em;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.testimonials-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.testimonial-card {
+    background-color: #fff;
+    color: var(--color-primary);
+    padding: 30px;
+    border-left: 5px solid var(--color-secondary);
+    max-width: 450px;
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(205, 180, 116, 0.2);
+}
+
+.quote {
+    font-family: var(--font-elegant);
+    font-size: 1.25em;
+    font-style: italic;
+    margin-bottom: 25px;
+    color: #333;
+    line-height: 1.5;
+}
+
+.client-rating {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px dashed #ccc;
+    padding-top: 10px;
+}
+
+.client-rating .stars {
+    color: var(--color-secondary);
+    font-size: 1.5em;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.client-rating .client-name {
+    font-family: var(--font-body);
+    font-weight: 500;
+    color: #555;
+    font-size: 0.95em;
+    text-align: right;
+}
+
+/* --- ÉQUIPE / ABOUT (Style standard) --- */
+.about-section {
+    padding: 100px 5%;
+    background-color: var(--color-bg-light);
+}
+
+.about-section h2 {
+    color: var(--color-primary);
+    font-size: 3em;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.story {
+    max-width: 800px;
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #333;
+    padding: 20px;
+    text-align: center;
+}
+
+.story h3 {
+    color: var(--color-secondary);
+    font-size: 2em;
+    margin-bottom: 15px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.team-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    max-width: 900px;
+    margin: 40px auto 0;
+}
+
+.team-member {
+    text-align: center;
+    max-width: 250px;
+    padding: 25px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border-bottom: 3px solid var(--color-secondary);
+}
+
+.team-member:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+}
+
+.team-member i {
+    font-size: 3.5em;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.team-member h4 {
+    font-family: var(--font-elegant);
+    font-size: 1.5em;
+    color: var(--color-primary);
+    margin-bottom: 5px;
+}
+
+.team-member p {
+    font-size: 0.95em;
+    color: #555;
+    font-weight: 400;
+}
+
+/* --- CONTACT & LOCALISATION (Design Tendance Noir & Or) --- */
+
+.contact-section {
+    padding: 100px 5%;
+    background-color: var(--color-primary);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.contact-info {
+    max-width: 900px;
+    width: 100%;
+    margin: auto;
+    background-color: #1a1a1a;
+    padding: 40px 50px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    border-top: 5px solid var(--color-secondary);
+}
+
+.contact-info h2 {
+    color: var(--color-secondary);
+    font-size: 3.5em;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 1px solid rgba(205, 180, 116, 0.3);
+    padding-bottom: 10px;
+}
+
+.contact-info p {
+    font-size: 1.15em;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    color: #e0e0e0;
+    transition: color 0.3s;
+}
+
+.contact-info i {
+    font-size: 1.6em;
+    margin-right: 20px;
+    color: var(--color-secondary);
+    min-width: 30px;
+}
+
+.location-title {
+    color: var(--color-secondary);
+    font-size: 2em;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: left;
+    border-left: 5px solid var(--color-secondary);
+    padding-left: 15px;
+}
+
+/* --- BLOC SOCIAL DANS LE CONTACT --- */
+.social-contact-block {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px dashed #555;
+    text-align: center;
+}
+
+.social-contact-block p {
+    color: var(--color-secondary);
+    font-weight: 700;
+    font-size: 1.3em;
+    margin-bottom: 15px;
+}
+
+.social-contact-block .social-icon-lg {
+    font-size: 2.5em;
+    margin: 0 15px;
+    color: var(--color-secondary);
+    transition: color 0.3s, transform 0.3s;
+}
+
+.social-contact-block .social-icon-lg:hover {
+    color: #fff;
+    transform: scale(1.15);
+}
+
+/* Carte Google Maps */
+.contact-info iframe {
+    width: 100%;
+    height: 350px;
+    border: 3px solid var(--color-secondary) !important;
+    filter: grayscale(80%) invert(10%);
+    transition: filter 0.5s;
+}
+
+/* --- COMMANDES EN LIGNE (Design Élégant Noir & Or) --- */
+
+.order-section {
+    padding-top: 120px;
+    background-color: var(--color-bg-light);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.order-section h2 {
+    font-size: 3em;
+    color: var(--color-primary);
+    margin-bottom: 50px;
+    border-bottom: 3px solid var(--color-secondary);
+    padding-bottom: 10px;
+}
+
+.cart-summary {
+    background-color: var(--color-primary);
+    color: #fff;
+    padding: 30px;
+    margin-bottom: 40px;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cart-summary h3 {
+    color: var(--color-secondary);
+    font-size: 2em;
+    margin-bottom: 20px;
+    text-align: left;
+    border-bottom: 1px solid rgba(205, 180, 116, 0.3);
+    padding-bottom: 5px;
+}
+
+#cart-list {
+    list-style: none;
+    margin-bottom: 20px;
+    padding-left: 0;
+    font-size: 1.1em;
+}
+
+.total-line {
+    font-size: 1.6em !important;
+    color: var(--color-secondary) !important;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 2px solid var(--color-secondary) !important;
+    text-align: left !important;
+}
+
+.total-line span {
+    font-size: 1.1em;
+    color: var(--color-secondary) !important;
+}
+
+#order-form {
+    background-color: #fff;
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+#order-form h3 {
+    color: var(--color-primary);
+    font-size: 2em;
+    margin-bottom: 25px;
+    text-align: left;
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: 5px;
+}
+
+#order-form input[type="text"],
+#order-form input[type="tel"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 1em;
+    font-family: var(--font-body);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Champs de saisie au focus élégant (Or) */
+#order-form input:focus {
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 5px rgba(205, 180, 116, 0.7);
+    outline: none;
+}
+
+.payment-option {
+    margin-top: 15px;
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid var(--color-secondary);
+    border-left: 5px solid var(--color-secondary);
+    background-color: #fcfcfc;
+    border-radius: 3px;
+    font-size: 1.1em;
+    color: var(--color-primary);
+}
+
+.btn-submit-order {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+    border: 2px solid var(--color-primary);
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.2em;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+.btn-submit-order:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    border-color: var(--color-secondary);
+    box-shadow: 0 8px 15px rgba(205, 180, 116, 0.5);
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--color-primary);
+    color: #fff;
+    font-size: 0.9em;
+}
+
+/* --- Responsive pour Mobile --- */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-actions {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .btn-commande {
+        margin-top: 10px;
+    }
+
+    .hero-section .hero-content p {
+        font-size: 1.4em;
+        margin-bottom: 10px;
+        /* Moins d'espace pour le h3 */
+    }
+
+    .hero-section .hero-content h3 {
+        font-size: 1.2em;
+        margin-bottom: 35px;
+        /* Espace avant le bouton mobile */
+    }
+
+    .btn-discover-black {
+        padding: 15px 30px;
+        font-size: 1em;
+    }
+
+    .featured-products-gallery h2 {
+        font-size: 2.5em;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+
+    .contact-info {
+        padding: 30px;
+    }
+
+    .contact-info h2 {
+        font-size: 2.5em;
+        text-align: center;
+    }
+
+    .order-section h2 {
+        font-size: 2.5em;
+        text-align: center;
+    }
+
+    .cart-summary,
+    #order-form {
+        max-width: 95%;
+        padding: 20px;
+    }
+        /* ================================================= */
+        /* --- STYLES PROMO EXCLUSIVE NAFAS (FLASH VENTE) ---*/
+        /* ================================================= */
+    
+        .special-offer {
+            /* Fond dégradé Noir/Rouge pour l'urgence */
+            background: linear-gradient(135deg, var(--color-secondary) 0%, #343a40 50%, #C0392B 100%);
+            color: var(--color-text-light);
+            border-radius: 12px;
+            text-align: center;
+            padding: 30px;
+            margin: var(--spacing-large) auto;
+            max-width: 800px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5),
+                /* Ombre profonde */
+                0 0 15px rgba(184, 134, 11, 0.7);
+            /* Lueur Or */
+            position: relative;
+            overflow: hidden;
+            border: 3px solid var(--color-primary);
+            /* Cadre Or */
+        }
+    
+        /* Titre de l'Offre */
+        .title-offer {
+            font-family: var(--font-serif);
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: #FFD700;
+            /* Or Vif */
+            margin-bottom: 10px;
+            letter-spacing: 4px;
+            text-shadow: 0 0 5px rgba(255, 215, 0, 0.8);
+            animation: pulse 1.5s infinite alternate;
+            /* Effet clignotant doux */
+        }
+    
+        /* Texte général de la promo */
+        .promo-text {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            color: #F8F8F8;
+            font-weight: 300;
+        }
+    
+        /* Conteneur des prix (pour l'encadrer) */
+        .promo-prices {
+            background-color: rgba(255, 255, 255, 0.05);
+            /* Arrière-plan légèrement transparent */
+            padding: 20px 30px;
+            border-radius: 10px;
+            margin: 20px auto 30px auto;
+            max-width: 80%;
+            border: 1px dashed rgba(255, 215, 0, 0.5);
+        }
+    
+        .promo-prices p {
+            font-size: 1.4rem;
+            margin: 10px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 5px;
+            border-bottom: 1px dotted rgba(255, 215, 0, 0.2);
+        }
+    
+        /* Taille (30ml, 50ml, 100ml) */
+        .promo-prices .size {
+            font-weight: 700;
+            color: var(--color-primary);
+            /* Or */
+            flex-grow: 1;
+            text-align: left;
+        }
+    
+        /* Ancien prix barré */
+        .promo-prices del {
+            color: rgba(255, 255, 255, 0.5);
+            /* Gris clair discret */
+            margin-right: 25px;
+            font-size: 1.1rem;
+            font-weight: 300;
+            text-decoration-thickness: 2px;
+            /* Ligne barrée plus épaisse */
+        }
+    
+        /* NOUVEAU prix Promo (Le point focal) */
+        .promo-prices .new-price {
+            font-size: 2.2rem;
+            font-weight: 900;
+            color: #FF4136;
+            /* Rouge d'alerte vif */
+            display: inline-block;
+            padding: 5px 12px;
+            background-color: var(--color-text-light);
+            /* Fond Blanc/Clair */
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(255, 65, 54, 0.8);
+            /* Lueur rouge */
+            min-width: 120px;
+        }
+    
+        /* Bouton COMMANDER de l'Offre */
+        .btn-commande-offre {
+            background-color: var(--color-primary);
+            /* Bouton principal en Or */
+            color: var(--color-secondary);
+            text-decoration: none;
+            padding: 18px 45px;
+            border-radius: 50px;
+            font-weight: 900;
+            display: inline-block;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            font-size: 1.3rem;
+            margin-top: 15px;
+            border: none;
+        }
+    
+        .btn-commande-offre:hover {
+            background-color: #FFD700;
+            /* Or plus clair */
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.7);
+        }
+    
+        /* Animation pour le titre */
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 0.9;
+            }
+    
+            100% {
+                transform: scale(1.03);
+                opacity: 1;
+            }
+        }
+    
+        /* Ajout d'une pseudo-classe pour le ruban/badge "PROMO" dans le coin */
+        .special-offer:before {
+            content: "PROMO MINI PRIX";
+            position: absolute;
+            top: 20px;
+            right: -50px;
+            background-color: #FF4136;
+            /* Rouge */
+            color: white;
+            padding: 5px 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transform: rotate(45deg);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            z-index: 10;
+        }
+}
